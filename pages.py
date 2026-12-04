@@ -1445,7 +1445,7 @@ input:focus,select:focus,textarea:focus{border-color:var(--accent)!important;box
   <button class="sb-close" id="close-sb"><i class="ti ti-x"></i></button>
   <div class="logo">
     <div class="logo-img"><img src="data:image/png;base64,/assets/pomp-net-mohammad-logo-2.svg" alt="POMP NET MOHAMMAD"></div>
-    <div><div class="logo-name">POMP NET MOHAMMAD</div><div class="logo-sub">SUPER JINX • ULTIMATE <span class="badge-stable">stable</span></div></div>
+    <div><div class="logo-name">POMP NET MOHAMMAD</div><div class="logo-sub">POMP NET MOHAMMAD <span class="badge-stable">stable</span></div></div>
   </div>
   <div class="nav-wrap">
     <div class="nav-sec">پنل</div>
@@ -1526,7 +1526,7 @@ input:focus,select:focus,textarea:focus{border-color:var(--accent)!important;box
     </div>
   </div>
   <div class="dash-footer">
-    <span class="df-text">POMP NET MOHAMMAD • SUPER JINX ULTIMATE</span>
+    <span class="df-text">POMP NET MOHAMMAD</span>
     <span class="df-text">قدرت ساخت، آزادی انتخاب، کنترل در دستان تو</span>
     <a class="df-link" href="#_support" target="_blank"><i class="ti ti-headset"></i> پشتیبانی</a>
   </div>
@@ -2890,7 +2890,7 @@ html,body{{min-height:100%;background:var(--bg);font-family:var(--serif);color:v
   .lock-form{{padding:20px 22px 26px}}
 }}
 @keyframes spin{{to{{transform:rotate(360deg)}}}}
-/* POMP NET MOHAMMAD • SUPER JINX ULTIMATE — premium dark red / black visual system */
+/* POMP NET MOHAMMAD — premium dark red / black visual system */
 :root{{
   --bg:#09090b;--bg2:#0e0e12;--panel:#121217;--panel2:#17171e;--panel3:#1d1d25;
   --border:rgba(255,255,255,.075);--border-red:rgba(139,53,255,.35);
@@ -2945,7 +2945,7 @@ input:focus,select:focus,textarea:focus{{border-color:var(--accent)!important;bo
   <div class="top">
     <div class="brand">
       <div class="brand-img"><img src="data:image/png;base64,{LOGO_B64}" alt="POMP NET MOHAMMAD"></div>
-      <div><div class="brand-name">POMP NET MOHAMMAD</div><div class="brand-sub">SUPER JINX • ULTIMATE</div></div>
+      <div><div class="brand-name">POMP NET MOHAMMAD</div><div class="brand-sub">POMP NET MOHAMMAD</div></div>
     </div>
     <div class="top-actions">
       <button class="icon-btn" id="theme-toggle" onclick="toggleTheme()" title="تغییر تم"><i class="ti ti-sun" id="theme-icon"></i></button>
@@ -2955,7 +2955,7 @@ input:focus,select:focus,textarea:focus{{border-color:var(--accent)!important;bo
   <div id="root">
     <div class="empty-state"><i class="ti ti-loader-2" style="animation:spin 1s linear infinite"></i>در حال بارگذاری...</div>
   </div>
-  <div class="footer">پشتیبانی: <a href="#" target="_blank">تنظیم‌نشده</a> · POMP NET MOHAMMAD • SUPER JINX ULTIMATE</div>
+  <div class="footer">پشتیبانی: <a href="#" target="_blank">تنظیم‌نشده</a> · POMP NET MOHAMMAD</div>
 </div>
 <script>
 const UUID_KEY='{uuid_key}';

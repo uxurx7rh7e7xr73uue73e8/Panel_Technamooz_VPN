@@ -3,7 +3,7 @@
 <table><tr><td align="center"><img src="assets/pomp-net-mohammad-logo-1.svg" alt="POMP NET MOHAMMAD Royal Lion" width="180"><br><b>ROYAL LION</b></td><td align="center"><img src="assets/pomp-net-mohammad-logo-2.svg" alt="POMP NET MOHAMMAD Royal Shield" width="180"><br><b>ROYAL SHIELD</b></td></tr></table>
 
 # POMP NET MOHAMMAD
-### SUPER JINX ULTIMATE
+### POMP NET MOHAMMAD
 **پنل اختصاصی مدیریت سرویس**
 
 قدرت ساخت، آزادی انتخاب، کنترل در دستان تو
@@ -27,7 +27,7 @@
 | بخش | مشخصات |
 |---|---|
 | نام محصول | **POMP NET MOHAMMAD** |
-| عنوان | **SUPER JINX ULTIMATE** |
+| عنوان | **POMP NET MOHAMMAD** |
 | تم | مشکی عمیق + بنفش نئونی + سطوح شیشه‌ای |
 | رابط | فارسی و انگلیسی، واکنش‌گرا و RTL |
 | اصل توسعه | حفظ هسته و مسیرهای موجود؛ تغییرات سازگار و محدود |
@@ -120,7 +120,7 @@ Workflow خودکار مخزن موارد زیر را بررسی می‌کند:
 
 <div align="center">
 
-**POMP NET MOHAMMAD · SUPER JINX ULTIMATE**
+**POMP NET MOHAMMAD**
 
 *قدرت ساخت، آزادی انتخاب، کنترل در دستان تو*
 
