@@ -1,1 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><defs><radialGradient id="bg"><stop stop-color="#241044"/><stop offset="1" stop-color="#050309"/></radialGradient><linearGradient id="p"><stop stop-color="#fff"/><stop offset=".45" stop-color="#c9a7ff"/><stop offset="1" stop-color="#7b22ff"/></linearGradient><filter id="g"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><circle cx="256" cy="256" r="246" fill="url(#bg)" stroke="#8b35ff" stroke-width="8"/><circle cx="256" cy="256" r="220" fill="none" stroke="#6b21c9" stroke-width="2" stroke-dasharray="8 12"/><path d="M142 151l-18-65 65 34 31-63 36 62 61-33-10 67" fill="#171020" stroke="url(#p)" stroke-width="12" stroke-linejoin="round" filter="url(#g)"/><path d="M170 192q-55 38-42 118l33 82 95 55 95-55 33-82q13-80-42-118l-39-27-47 20-47-20z" fill="#0b0812" stroke="url(#p)" stroke-width="9"/><path d="M178 244l45 15-22 26-40-13m173-28-45 15 22 26 40-13" fill="none" stroke="#a56aff" stroke-width="13" stroke-linecap="round"/><path d="M211 319q45 40 90 0l-12 57-33 23-33-23z" fill="#26103f" stroke="#c6a0ff" stroke-width="7"/><path d="M227 348l29 18 29-18" fill="none" stroke="#fff" stroke-width="6"/><text x="256" y="458" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="31" font-weight="900" letter-spacing="3">POMP NET</text><text x="256" y="488" text-anchor="middle" fill="#b77cff" font-family="Arial,sans-serif" font-size="20" font-weight="800" letter-spacing="4">MOHAMMAD</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<defs>
+ <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".25" stop-color="#aaa6c7"/><stop offset=".52" stop-color="#f8f5ff"/><stop offset=".78" stop-color="#69617f"/><stop offset="1" stop-color="#fff"/></linearGradient>
+ <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e4b7ff"/><stop offset=".45" stop-color="#a43cff"/><stop offset="1" stop-color="#4c00bd"/></linearGradient>
+ <radialGradient id="bg"><stop stop-color="#241044"/><stop offset="1" stop-color="#050309"/></radialGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="512" height="512" rx="92" fill="url(#bg)"/>
+<circle cx="256" cy="248" r="205" fill="none" stroke="#812aff" stroke-width="5" opacity=".8" filter="url(#glow)"/>
+<circle cx="256" cy="248" r="187" fill="none" stroke="#d7aaff" stroke-width="2" opacity=".55"/>
+<path d="M92 186 130 82l69 51 57-89 57 89 69-51 38 104-53-24-54 39H146l-54-39Z" fill="#090611" stroke="url(#metal)" stroke-width="10" stroke-linejoin="round"/>
+<path d="m130 82 20 68 49-17 57-89 57 89 49 17 20-68-69 51-57-89-57 89-69-51Z" fill="url(#violet)" opacity=".8"/>
+<path d="M156 180q-25 55-4 129l39 76 65 43 65-43 39-76q21-74-4-129-47-43-100-43t-100 43Z" fill="#09070f" stroke="url(#metal)" stroke-width="8"/>
+<path d="M163 207q43-62 93-62t93 62l-27 112-66 63-66-63-27-112Z" fill="#171020" stroke="#8f43ff" stroke-width="5"/>
+<path d="m178 238 48 10-35 22m143-32-48 10 35 22" fill="none" stroke="#c58aff" stroke-width="11" stroke-linecap="round"/>
+<path d="M212 308q44 36 88 0" fill="none" stroke="url(#metal)" stroke-width="8" stroke-linecap="round"/>
+<path d="M224 266h64l-32 48Z" fill="url(#violet)" stroke="#eee4ff" stroke-width="4"/>
+<text x="256" y="298" text-anchor="middle" font-family="Arial,sans-serif" font-size="35" font-weight="900" fill="#fff">P</text>
+<path d="M78 420h356" stroke="#8b35ff" stroke-width="4" opacity=".8"/>
+<text x="256" y="457" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" font-weight="900" letter-spacing="2" fill="url(#metal)">POMP NET</text>
+<text x="256" y="486" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" font-weight="800" letter-spacing="4" fill="#b76aff">MOHAMMAD</text>
+</svg>
