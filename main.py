@@ -1195,6 +1195,7 @@ async def make_link(
     limit_bytes: int | None = None,
     expires_at: str | None = None,
     speed_limit_bytes: int | None = None,
+    plan: str = "vip",
 ) -> tuple[str, dict]:
     uid = generate_uuid()
     if limit_bytes is not None:
@@ -1219,6 +1220,7 @@ async def make_link(
 
     link_data = {
         "label": label or "POMP NET MOHAMMAD • VIP",
+        "plan": "premium" if str(plan).strip().lower() in {"premium", "پریمیوم", "gold"} else "vip",
         "active": True,
         "created_at": datetime.now().isoformat(),
         "used_bytes": 0,
@@ -1301,6 +1303,7 @@ async def create_link(request: Request, _=Depends(require_auth)):
         speed_limit_value=float(body.get("speed_limit_value", 0) or 0),
         speed_limit_unit=str(body.get("speed_limit_unit", "Mbps")),
         clean_ip=str(body.get("clean_ip", "")).strip(),
+        plan=str(body.get("plan", "vip")),
     )
     host = get_host(request)
     return {
