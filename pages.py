@@ -462,7 +462,7 @@ LOGIN_HTML = r"""<!DOCTYPE html>
 
       <div class="hint-box">
         <span class="hint-title" id="i18n-hint">Initial Defaults:</span>
-        <span class="hint-creds" onclick="fillDefaults()" title="Click to fill">Amirparsa / Technamooz</span>
+        <span class="hint-creds" onclick="fillDefaults()" title="Click to fill">Amirparsa / POMP NET MOHAMMAD</span>
       </div>
 
       <form id="login-form">
@@ -477,7 +477,7 @@ LOGIN_HTML = r"""<!DOCTYPE html>
         <div class="field-group">
           <label class="field-label" id="i18n-pass-label">Password</label>
           <div class="input-wrapper">
-            <input type="password" id="password" value="Technamooz" required autocomplete="current-password">
+            <input type="password" id="password" value="POMP NET MOHAMMAD" required autocomplete="current-password">
             <button type="button" class="toggle-pw-btn" onclick="togglePasswordVisibility()">
               <i class="ti ti-eye" id="pw-eye-icon"></i>
             </button>
@@ -509,12 +509,12 @@ LOGIN_HTML = r"""<!DOCTYPE html>
           Developed by <strong>POMP NET Team</strong>
         </div>
         <div class="social-links">
-          <a href="https://youtube.com/@technamooz" target="_blank" class="social-link" title="YouTube"><i class="ti ti-brand-youtube"></i></a>
-          <a href="https://t.me/technamooz" target="_blank" class="social-link" title="Telegram Channel"><i class="ti ti-brand-telegram"></i></a>
-          <a href="https://instagram.com/technamooz" target="_blank" class="social-link" title="Instagram"><i class="ti ti-brand-instagram"></i></a>
-          <a href="https://twitter.com/technamooz" target="_blank" class="social-link" title="Twitter / X"><i class="ti ti-brand-x"></i></a>
-          <a href="https://github.com/technamooz" target="_blank" class="social-link" title="GitHub"><i class="ti ti-brand-github"></i></a>
-          <a href="https://technamooz.ir" target="_blank" class="social-link" title="Official Website"><i class="ti ti-world"></i></a>
+          <a href="#" target="_blank" class="social-link" title="YouTube"><i class="ti ti-brand-youtube"></i></a>
+          <a href="#" target="_blank" class="social-link" title="Telegram Channel"><i class="ti ti-brand-telegram"></i></a>
+          <a href="#" target="_blank" class="social-link" title="Instagram"><i class="ti ti-brand-instagram"></i></a>
+          <a href="#" target="_blank" class="social-link" title="Twitter / X"><i class="ti ti-brand-x"></i></a>
+          <a href="#" target="_blank" class="social-link" title="GitHub"><i class="ti ti-brand-github"></i></a>
+          <a href="#" target="_blank" class="social-link" title="Official Website"><i class="ti ti-world"></i></a>
         </div>
       </div>
     </div>
@@ -597,7 +597,7 @@ LOGIN_HTML = r"""<!DOCTYPE html>
 
     function fillDefaults() {
       document.getElementById('username').value = 'Amirparsa';
-      document.getElementById('password').value = 'Technamooz';
+      document.getElementById('password').value = 'POMP NET MOHAMMAD';
     }
 
     async function refreshCaptcha() {
@@ -1524,7 +1524,7 @@ input:focus,select:focus,textarea:focus{border-color:var(--accent)!important;box
   <div class="dash-footer">
     <span class="df-text">POMP NET MOHAMMAD • SUPER JINX ULTIMATE</span>
     <span class="df-text">قدرت ساخت، آزادی انتخاب، کنترل در دستان تو</span>
-    <a class="df-link" href="https://t.me/technamooz_support" target="_blank"><i class="ti ti-headset"></i> پشتیبانی</a>
+    <a class="df-link" href="#_support" target="_blank"><i class="ti ti-headset"></i> پشتیبانی</a>
   </div>
 </section>
 <section class="pg" id="pg-links">
@@ -1870,7 +1870,7 @@ input:focus,select:focus,textarea:focus{border-color:var(--accent)!important;box
         <div class="srv-tile"><div class="srv-tile-icon"><i class="ti ti-versions"></i></div><div class="srv-tile-text"><div class="srv-tile-label">نسخه</div><div class="srv-tile-val">v1.0.0.0 stable</div></div></div>
         <div class="srv-tile"><div class="srv-tile-icon"><i class="ti ti-brand-fastapi"></i></div><div class="srv-tile-text"><div class="srv-tile-label">فریم‌ورک</div><div class="srv-tile-val">FastAPI + Uvicorn</div></div></div>
         <div class="srv-tile"><div class="srv-tile-icon"><i class="ti ti-cloud"></i></div><div class="srv-tile-text"><div class="srv-tile-label">پلتفرم</div><div class="srv-tile-val">Railway</div></div></div>
-        <div class="srv-tile" style="grid-column:1/-1"><div class="srv-tile-icon"><i class="ti ti-device-floppy"></i></div><div class="srv-tile-text"><div class="srv-tile-label">ذخیره‌سازی و ابزارها</div><div class="srv-tile-val">Technamooz State · /data</div><div style="display:flex;gap:8px;margin-top:9px;flex-wrap:wrap"><button class="btn btn-o btn-sm" onclick="downloadBackup()"><i class="ti ti-download"></i> دانلود Backup</button><button class="btn btn-o btn-sm" onclick="exportActiveLinks()"><i class="ti ti-file-export"></i> Export لینک‌ها</button></div></div></div>
+        <div class="srv-tile" style="grid-column:1/-1"><div class="srv-tile-icon"><i class="ti ti-device-floppy"></i></div><div class="srv-tile-text"><div class="srv-tile-label">ذخیره‌سازی و ابزارها</div><div class="srv-tile-val">POMP NET MOHAMMAD State · /data</div><div style="display:flex;gap:8px;margin-top:9px;flex-wrap:wrap"><button class="btn btn-o btn-sm" onclick="downloadBackup()"><i class="ti ti-download"></i> دانلود Backup</button><button class="btn btn-o btn-sm" onclick="exportActiveLinks()"><i class="ti ti-file-export"></i> Export لینک‌ها</button></div></div></div>
       </div>
     </div>
     <div class="pw-panel">
@@ -1931,37 +1931,37 @@ input:focus,select:focus,textarea:focus{border-color:var(--accent)!important;box
       </div>
     </div>
     <div class="srv-tiles">
-      <a class="srv-tile" href="https://t.me/technamooz" target="_blank" style="text-decoration:none;cursor:pointer">
+      <a class="srv-tile" href="#" target="_blank" style="text-decoration:none;cursor:pointer">
         <div class="srv-tile-icon"><i class="ti ti-brand-telegram"></i></div>
-        <div class="srv-tile-text"><div class="srv-tile-label">تلگرام</div><div class="srv-tile-val">@technamooz</div></div>
+        <div class="srv-tile-text"><div class="srv-tile-label">تلگرام</div><div class="srv-tile-val">تنظیم‌نشده</div></div>
       </a>
-      <a class="srv-tile" href="https://www.instagram.com/technamooz" target="_blank" style="text-decoration:none;cursor:pointer">
+      <a class="srv-tile" href="#" target="_blank" style="text-decoration:none;cursor:pointer">
         <div class="srv-tile-icon"><i class="ti ti-brand-instagram"></i></div>
-        <div class="srv-tile-text"><div class="srv-tile-label">اینستاگرام</div><div class="srv-tile-val">@technamooz</div></div>
+        <div class="srv-tile-text"><div class="srv-tile-label">اینستاگرام</div><div class="srv-tile-val">تنظیم‌نشده</div></div>
       </a>
-      <a class="srv-tile" href="https://www.youtube.com/@technamooz" target="_blank" style="text-decoration:none;cursor:pointer">
+      <a class="srv-tile" href="#" target="_blank" style="text-decoration:none;cursor:pointer">
         <div class="srv-tile-icon"><i class="ti ti-brand-youtube"></i></div>
-        <div class="srv-tile-text"><div class="srv-tile-label">یوتیوب</div><div class="srv-tile-val">@technamooz</div></div>
+        <div class="srv-tile-text"><div class="srv-tile-label">یوتیوب</div><div class="srv-tile-val">تنظیم‌نشده</div></div>
       </a>
-      <a class="srv-tile" href="https://x.com/technamooz" target="_blank" style="text-decoration:none;cursor:pointer">
+      <a class="srv-tile" href="#" target="_blank" style="text-decoration:none;cursor:pointer">
         <div class="srv-tile-icon"><i class="ti ti-brand-x"></i></div>
-        <div class="srv-tile-text"><div class="srv-tile-label">توییتر / X</div><div class="srv-tile-val">@technamooz</div></div>
+        <div class="srv-tile-text"><div class="srv-tile-label">توییتر / X</div><div class="srv-tile-val">تنظیم‌نشده</div></div>
       </a>
       <a class="srv-tile" href="https://github.com/amirparsa" target="_blank" style="text-decoration:none;cursor:pointer">
         <div class="srv-tile-icon"><i class="ti ti-brand-github"></i></div>
         <div class="srv-tile-text"><div class="srv-tile-label">سازنده</div><div class="srv-tile-val">amirparsa</div></div>
       </a>
-      <a class="srv-tile" href="https://technamooz.ir" target="_blank" style="text-decoration:none;cursor:pointer">
+      <a class="srv-tile" href="#" target="_blank" style="text-decoration:none;cursor:pointer">
         <div class="srv-tile-icon"><i class="ti ti-world-www"></i></div>
-        <div class="srv-tile-text"><div class="srv-tile-label">وب‌سایت رسمی</div><div class="srv-tile-val">Technamooz.ir</div></div>
+        <div class="srv-tile-text"><div class="srv-tile-label">وب‌سایت رسمی</div><div class="srv-tile-val">تنظیم‌نشده</div></div>
       </a>
-      <a class="srv-tile" href="https://t.me/technamooz_support" target="_blank" style="text-decoration:none;cursor:pointer">
+      <a class="srv-tile" href="#_support" target="_blank" style="text-decoration:none;cursor:pointer">
         <div class="srv-tile-icon"><i class="ti ti-message-circle"></i></div>
-        <div class="srv-tile-text"><div class="srv-tile-label">پشتیبانی مستقیم</div><div class="srv-tile-val">@technamooz_support</div></div>
+        <div class="srv-tile-text"><div class="srv-tile-label">پشتیبانی مستقیم</div><div class="srv-tile-val">تنظیم‌نشده</div></div>
       </a>
-      <a class="srv-tile" href="mailto:Technamooz@gmail.com" style="text-decoration:none;cursor:pointer">
+      <a class="srv-tile" href="#" style="text-decoration:none;cursor:pointer">
         <div class="srv-tile-icon"><i class="ti ti-mail"></i></div>
-        <div class="srv-tile-text"><div class="srv-tile-label">ایمیل</div><div class="srv-tile-val">Technamooz@gmail.com</div></div>
+        <div class="srv-tile-text"><div class="srv-tile-label">ایمیل</div><div class="srv-tile-val">تنظیم‌نشده</div></div>
       </a>
     </div>
   </div>
@@ -2002,7 +2002,7 @@ function protoBadge(p){
 }
 let currentLang=localStorage.getItem('technamooz-lang')||'en';
 const I18N={
-'داشبورد':'Dashboard','کانفیگ‌ها':'Configurations','گروه‌های ساب':'Subscription Groups','سابسکریپشن':'Subscriptions','ترافیک':'Traffic','اتصالات':'Connections','امنیت':'Security','لاگ فعالیت‌ها':'Activity Logs','خطاها':'Errors','تست WebSocket':'WebSocket Test','تنظیمات':'Settings','پشتیبانی':'Support','ربات تلگرام':'Telegram Bot','ورود به داشبورد':'Sign in to dashboard','ورود به پنل':'Panel Sign In','ساخت کانفیگ جدید':'Create New Configuration','گروه‌های ساب':'Subscription Groups','پشتیبانی POMP NET':'Technamooz Support','تنظیمات سیستم':'System Settings','تغییر رمز عبور':'Change Password','ذخیره تغییرات':'Save Changes','ذخیره رمز جدید':'Save New Password','انصراف':'Cancel','ذخیره':'Save','بستن':'Close','رفرش':'Refresh','کپی':'Copy','دانلود Backup':'Download Backup','Export لینک‌ها':'Export Links','پشتیبانی مستقیم':'Direct Support','وب‌سایت رسمی':'Official Website','تلگرام':'Telegram','اینستاگرام':'Instagram','یوتیوب':'YouTube','توییتر / X':'Twitter / X','سازنده':'Creator','فعال':'Active','نامحدود':'Unlimited','در حال بارگذاری...':'Loading...','پیش‌فرض اولیه · Initial defaults':'Initial defaults','نام کاربری':'Username','رمز عبور · Password':'Password','کد امنیتی · Security code':'Security code','کد / code':'Code','در حال ورود...':'Signing in...'
+'داشبورد':'Dashboard','کانفیگ‌ها':'Configurations','گروه‌های ساب':'Subscription Groups','سابسکریپشن':'Subscriptions','ترافیک':'Traffic','اتصالات':'Connections','امنیت':'Security','لاگ فعالیت‌ها':'Activity Logs','خطاها':'Errors','تست WebSocket':'WebSocket Test','تنظیمات':'Settings','پشتیبانی':'Support','ربات تلگرام':'Telegram Bot','ورود به داشبورد':'Sign in to dashboard','ورود به پنل':'Panel Sign In','ساخت کانفیگ جدید':'Create New Configuration','گروه‌های ساب':'Subscription Groups','پشتیبانی POMP NET':'POMP NET MOHAMMAD Support','تنظیمات سیستم':'System Settings','تغییر رمز عبور':'Change Password','ذخیره تغییرات':'Save Changes','ذخیره رمز جدید':'Save New Password','انصراف':'Cancel','ذخیره':'Save','بستن':'Close','رفرش':'Refresh','کپی':'Copy','دانلود Backup':'Download Backup','Export لینک‌ها':'Export Links','پشتیبانی مستقیم':'Direct Support','وب‌سایت رسمی':'Official Website','تلگرام':'Telegram','اینستاگرام':'Instagram','یوتیوب':'YouTube','توییتر / X':'Twitter / X','سازنده':'Creator','فعال':'Active','نامحدود':'Unlimited','در حال بارگذاری...':'Loading...','پیش‌فرض اولیه · Initial defaults':'Initial defaults','نام کاربری':'Username','رمز عبور · Password':'Password','کد امنیتی · Security code':'Security code','کد / code':'Code','در حال ورود...':'Signing in...'
 };
 function translatePage(lang){document.querySelectorAll('body *').forEach(el=>{if(el.children.length===0&&el.childNodes.length===1){const raw=el.textContent.trim();if(!el.dataset.i18nOriginal)el.dataset.i18nOriginal=raw;const original=el.dataset.i18nOriginal;el.textContent=lang==='en'?(I18N[original]||original):original;}})}
 function applyLanguage(lang){currentLang=lang;localStorage.setItem('technamooz-lang',lang);document.documentElement.lang=lang;document.documentElement.dir=lang==='fa'?'rtl':'ltr';const b=document.getElementById('lang-btn');if(b)b.textContent=lang==='fa'?'EN':'فا';translatePage(lang);}
@@ -2953,7 +2953,7 @@ input:focus,select:focus,textarea:focus{{border-color:var(--accent)!important;bo
   <div id="root">
     <div class="empty-state"><i class="ti ti-loader-2" style="animation:spin 1s linear infinite"></i>در حال بارگذاری...</div>
   </div>
-  <div class="footer">پشتیبانی: <a href="https://t.me/technamooz" target="_blank">@technamooz</a> · POMP NET MOHAMMAD • SUPER JINX ULTIMATE</div>
+  <div class="footer">پشتیبانی: <a href="#" target="_blank">تنظیم‌نشده</a> · POMP NET MOHAMMAD • SUPER JINX ULTIMATE</div>
 </div>
 <script>
 const UUID_KEY='{uuid_key}';
