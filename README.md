@@ -1,6 +1,8 @@
 <div align="center">
 
-<table><tr><td align="center" width="50%"><img src="assets/pomp-net-mohammad-logo-1.svg" alt="لوگوی شیر تاج‌دار POMP NET MOHAMMAD برای صفحه ورود" width="220"><br><strong>نشان صفحه ورود</strong><br><sub>ROYAL LION · POMP NET MOHAMMAD</sub></td><td align="center" width="50%"><img src="assets/pomp-net-mohammad-logo-2.svg" alt="لوگوی سپر و نشان POMP NET MOHAMMAD برای داشبورد" width="220"><br><strong>نشان داشبورد و نوار کناری</strong><br><sub>ROYAL SHIELD · POMP NET MOHAMMAD</sub></td></tr></table>
+<p align="center"><img src="assets/pomp-net-mohammad-emblem.svg" alt="نشان اختصاصی POMP NET MOHAMMAD با امضای Mohammad Amir" width="300"></p>
+
+<p align="center"><strong>POMP NET MOHAMMAD · MOHAMMAD AMIR</strong></p>
 
 # POMP NET MOHAMMAD
 ### POMP NET MOHAMMAD
@@ -34,10 +36,10 @@
 
 ## ✦ طراحی و هویت بصری
 
-- دو نشان متفاوت استفاده می‌شوند: نشان شیر تاج‌دار برای صفحه ورود و نشان سپر P برای داشبورد و نوار کناری.
+- یک نشان یکپارچه و اختصاصی POMP NET MOHAMMAD با امضای Mohammad Amir در صفحه ورود و داشبورد استفاده می‌شود.
 - دکمه‌های رنگی و نشان‌های وضعیت در README با Badgeهای قابل کلیک پیاده‌سازی شده‌اند.
 - تم محصول بر پایه مشکی و بنفش نئونی است؛ بدون تغییر بی‌دلیل هسته پنل.
-- لوگوها به‌صورت دارایی استاتیک از مسیر `/assets` سرو می‌شوند؛ صفحه ورود و داشبورد عمداً از دو نشان جداگانه استفاده می‌کنند.
+- لوگو به‌صورت دارایی SVG استاتیک از مسیر `/assets` سرو می‌شود؛ ساختار، چیدمان و منطق پنل حفظ شده‌اند.
 
 ## ✦ امکانات موجود در کد
 
