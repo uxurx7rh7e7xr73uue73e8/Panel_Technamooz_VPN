@@ -1579,6 +1579,13 @@ input:focus,select:focus,textarea:focus{border-color:var(--accent)!important;box
         </div>
       </div>
       <div class="cp-block mb16">
+        <div class="cp-block-label"><i class="ti ti-crown"></i> سطح سرویس</div>
+        <select class="cp-input-full fs" id="nl-plan">
+          <option value="vip" selected>⚡ POMP NET VIP</option>
+          <option value="premium">👑 POMP NET PREMIUM</option>
+        </select>
+      </div>
+      <div class="cp-block mb16">
         <div class="cp-block-label"><i class="ti ti-plug-connected"></i> پروتکل انتقال</div>
         <select id="nl-proto" style="display:none">
           <option value="vless-ws">VLESS / WebSocket</option>
@@ -2225,6 +2232,7 @@ async function loadLinks(){
 }
 async function createLink(){
   const label=document.getElementById('nl-label').value.trim()||'کانفیگ جدید';
+  const plan=document.getElementById('nl-plan').value;
   const val=document.getElementById('nl-val').value;
   const unit=document.getElementById('nl-unit').value;
   const exp=document.getElementById('nl-exp').value;
@@ -2238,7 +2246,7 @@ async function createLink(){
   const speed_limit_value=Number(document.getElementById('nl-speed').value)||0;
   const speed_limit_unit=document.getElementById('nl-speed-unit').value;
   try{
-    const r=await authF('/api/links',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({label,limit_value:val||0,limit_unit:unit,expires_days:exp||0,note,sub_id,protocol,fingerprint,alpn,port,ip_limit,speed_limit_value,speed_limit_unit})});
+    const r=await authF('/api/links',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({label,plan,limit_value:val||0,limit_unit:unit,expires_days:exp||0,note,sub_id,protocol,fingerprint,alpn,port,ip_limit,speed_limit_value,speed_limit_unit})});
     if(!r.ok)throw new Error('failed');
     ['nl-label','nl-val','nl-exp','nl-note','nl-alpn'].forEach(id=>document.getElementById(id).value='');
     document.getElementById('nl-port').value='443';
