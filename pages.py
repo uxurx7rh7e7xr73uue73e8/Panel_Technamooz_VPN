@@ -445,7 +445,7 @@ LOGIN_HTML = r"""<!DOCTYPE html>
     <div class="glass-card">
       <div class="brand-header">
         <div class="logo-wrapper">
-          <img src="data:image/png;base64,/assets/pomp-net-mohammad-logo-1.svg" alt="POMP NET MOHAMMAD">
+          <img src="/assets/pomp-net-mohammad-logo-1.svg" alt="POMP NET MOHAMMAD">
         </div>
         <h1 class="brand-title">
           <span>POMP NET MOHAMMAD</span>
@@ -1432,7 +1432,7 @@ input:focus,select:focus,textarea:focus{border-color:var(--accent)!important;box
 </div>
 <div class="mob-top">
   <div class="ml">
-    <div class="mob-logo"><img src="data:image/png;base64,/assets/pomp-net-mohammad-logo-2.svg" alt="POMP NET MOHAMMAD"></div>
+    <div class="mob-logo"><img src="/assets/pomp-net-mohammad-logo-2.svg" alt="POMP NET MOHAMMAD"></div>
     <span class="mob-title">POMP NET</span>
   </div>
   <div class="mob-right">
@@ -1444,7 +1444,7 @@ input:focus,select:focus,textarea:focus{border-color:var(--accent)!important;box
 <aside class="sidebar" id="sb">
   <button class="sb-close" id="close-sb"><i class="ti ti-x"></i></button>
   <div class="logo">
-    <div class="logo-img"><img src="data:image/png;base64,/assets/pomp-net-mohammad-logo-2.svg" alt="POMP NET MOHAMMAD"></div>
+    <div class="logo-img"><img src="/assets/pomp-net-mohammad-logo-2.svg" alt="POMP NET MOHAMMAD"></div>
     <div><div class="logo-name">POMP NET MOHAMMAD</div><div class="logo-sub">POMP NET MOHAMMAD <span class="badge-stable">stable</span></div></div>
   </div>
   <div class="nav-wrap">
