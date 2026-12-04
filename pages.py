@@ -538,7 +538,7 @@ LOGIN_HTML = r"""<!DOCTYPE html>
         langBtn: "فارسی",
       },
       fa: {
-        title: "پنل تکناموز · ورود به سیستم",
+        title: "POMP NET MOHAMMAD · ورود به پنل",
         sub: "پنل حرفه‌ای ساخت و مدیریت کانفیگ‌های امن و پرسرعت",
         hint: "مشخصات پیش‌فرض ورود:",
         userLabel: "نام کاربری مدیر",
@@ -2052,7 +2052,7 @@ async function downloadBackup(){
     const r=await authF('/api/backup');
     if(!r.ok)throw new Error('backup failed');
     const blob=await r.blob(), a=document.createElement('a');
-    a.href=URL.createObjectURL(blob);a.download='technamooz-backup.json';a.click();URL.revokeObjectURL(a.href);
+    a.href=URL.createObjectURL(blob);a.download='pomp-net-mohammad-backup.json';a.click();URL.revokeObjectURL(a.href);
     toast('فایل پشتیبان دانلود شد','ok');
   }catch(e){toast('دانلود پشتیبان ناموفق بود','err')}
 }
@@ -2060,7 +2060,7 @@ async function exportActiveLinks(){
   try{
     const r=await authF('/api/links/export'), d=await r.json();
     const blob=new Blob([(d.links||[]).join('\\n')+'\\n'],{type:'text/plain;charset=utf-8'}), a=document.createElement('a');
-    a.href=URL.createObjectURL(blob);a.download='technamooz-active-links.txt';a.click();URL.revokeObjectURL(a.href);
+    a.href=URL.createObjectURL(blob);a.download='pomp-net-mohammad-active-links.txt';a.click();URL.revokeObjectURL(a.href);
     toast(`${d.count||0} لینک export شد`,'ok');
   }catch(e){toast('Export لینک‌ها ناموفق بود','err')}
 }
