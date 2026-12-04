@@ -1,6 +1,6 @@
 <div align="center">
 
-<table><tr><td align="center"><img src="assets/pomp-net-mohammad-logo-1.svg" alt="POMP NET MOHAMMAD Royal Lion" width="180"><br><b>ROYAL LION</b></td><td align="center"><img src="assets/pomp-net-mohammad-logo-2.svg" alt="POMP NET MOHAMMAD Royal Shield" width="180"><br><b>ROYAL SHIELD</b></td></tr></table>
+<table><tr><td align="center" width="50%"><img src="assets/pomp-net-mohammad-logo-1.svg" alt="لوگوی شیر تاج‌دار POMP NET MOHAMMAD برای صفحه ورود" width="220"><br><strong>نشان صفحه ورود</strong><br><sub>ROYAL LION · POMP NET MOHAMMAD</sub></td><td align="center" width="50%"><img src="assets/pomp-net-mohammad-logo-2.svg" alt="لوگوی سپر و نشان POMP NET MOHAMMAD برای داشبورد" width="220"><br><strong>نشان داشبورد و نوار کناری</strong><br><sub>ROYAL SHIELD · POMP NET MOHAMMAD</sub></td></tr></table>
 
 # POMP NET MOHAMMAD
 ### POMP NET MOHAMMAD
