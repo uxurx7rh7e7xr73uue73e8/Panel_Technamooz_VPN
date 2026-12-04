@@ -509,12 +509,12 @@ LOGIN_HTML = r"""<!DOCTYPE html>
           Developed by <strong>POMP NET Team</strong>
         </div>
         <div class="social-links">
-          <a href="#" target="_blank" class="social-link" title="YouTube"><i class="ti ti-brand-youtube"></i></a>
-          <a href="#" target="_blank" class="social-link" title="Telegram Channel"><i class="ti ti-brand-telegram"></i></a>
-          <a href="#" target="_blank" class="social-link" title="Instagram"><i class="ti ti-brand-instagram"></i></a>
-          <a href="#" target="_blank" class="social-link" title="Twitter / X"><i class="ti ti-brand-x"></i></a>
-          <a href="#" target="_blank" class="social-link" title="GitHub"><i class="ti ti-brand-github"></i></a>
-          <a href="#" target="_blank" class="social-link" title="Official Website"><i class="ti ti-world"></i></a>
+          <a href="#" aria-disabled="true" class="social-link" title="YouTube"><i class="ti ti-brand-youtube"></i></a>
+          <a href="#" aria-disabled="true" class="social-link" title="Telegram Channel"><i class="ti ti-brand-telegram"></i></a>
+          <a href="#" aria-disabled="true" class="social-link" title="Instagram"><i class="ti ti-brand-instagram"></i></a>
+          <a href="#" aria-disabled="true" class="social-link" title="Twitter / X"><i class="ti ti-brand-x"></i></a>
+          <a href="#" aria-disabled="true" class="social-link" title="GitHub"><i class="ti ti-brand-github"></i></a>
+          <a href="#" aria-disabled="true" class="social-link" title="Official Website"><i class="ti ti-world"></i></a>
         </div>
       </div>
     </div>
@@ -1931,37 +1931,37 @@ input:focus,select:focus,textarea:focus{border-color:var(--accent)!important;box
       </div>
     </div>
     <div class="srv-tiles">
-      <a class="srv-tile" href="#" target="_blank" style="text-decoration:none;cursor:pointer">
+      <a class="srv-tile" href="#" aria-disabled="true" style="text-decoration:none;cursor:default">
         <div class="srv-tile-icon"><i class="ti ti-brand-telegram"></i></div>
-        <div class="srv-tile-text"><div class="srv-tile-label">تلگرام</div><div class="srv-tile-val">تنظیم‌نشده</div></div>
+        <div class="srv-tile-text"><div class="srv-tile-label">تلگرام پشتیبانی</div><div class="srv-tile-val">لینک در تنظیمات ثبت نشده</div></div>
       </a>
-      <a class="srv-tile" href="#" target="_blank" style="text-decoration:none;cursor:pointer">
+      <a class="srv-tile" href="#" aria-disabled="true" style="text-decoration:none;cursor:default">
         <div class="srv-tile-icon"><i class="ti ti-brand-instagram"></i></div>
-        <div class="srv-tile-text"><div class="srv-tile-label">اینستاگرام</div><div class="srv-tile-val">تنظیم‌نشده</div></div>
+        <div class="srv-tile-text"><div class="srv-tile-label">اینستاگرام</div><div class="srv-tile-val">تنظیم نشده</div></div>
       </a>
-      <a class="srv-tile" href="#" target="_blank" style="text-decoration:none;cursor:pointer">
+      <a class="srv-tile" href="#" aria-disabled="true" style="text-decoration:none;cursor:default">
         <div class="srv-tile-icon"><i class="ti ti-brand-youtube"></i></div>
-        <div class="srv-tile-text"><div class="srv-tile-label">یوتیوب</div><div class="srv-tile-val">تنظیم‌نشده</div></div>
+        <div class="srv-tile-text"><div class="srv-tile-label">یوتیوب</div><div class="srv-tile-val">تنظیم نشده</div></div>
       </a>
-      <a class="srv-tile" href="#" target="_blank" style="text-decoration:none;cursor:pointer">
+      <a class="srv-tile" href="#" aria-disabled="true" style="text-decoration:none;cursor:default">
         <div class="srv-tile-icon"><i class="ti ti-brand-x"></i></div>
-        <div class="srv-tile-text"><div class="srv-tile-label">توییتر / X</div><div class="srv-tile-val">تنظیم‌نشده</div></div>
+        <div class="srv-tile-text"><div class="srv-tile-label">شبکه اجتماعی</div><div class="srv-tile-val">تنظیم نشده</div></div>
       </a>
       <a class="srv-tile" href="https://github.com/amirparsa" target="_blank" style="text-decoration:none;cursor:pointer">
         <div class="srv-tile-icon"><i class="ti ti-brand-github"></i></div>
         <div class="srv-tile-text"><div class="srv-tile-label">سازنده</div><div class="srv-tile-val">amirparsa</div></div>
       </a>
-      <a class="srv-tile" href="#" target="_blank" style="text-decoration:none;cursor:pointer">
+      <a class="srv-tile" href="#" aria-disabled="true" style="text-decoration:none;cursor:default">
         <div class="srv-tile-icon"><i class="ti ti-world-www"></i></div>
-        <div class="srv-tile-text"><div class="srv-tile-label">وب‌سایت رسمی</div><div class="srv-tile-val">تنظیم‌نشده</div></div>
+        <div class="srv-tile-text"><div class="srv-tile-label">وب‌سایت رسمی</div><div class="srv-tile-val">تنظیم نشده</div></div>
       </a>
       <a class="srv-tile" href="#_support" target="_blank" style="text-decoration:none;cursor:pointer">
         <div class="srv-tile-icon"><i class="ti ti-message-circle"></i></div>
-        <div class="srv-tile-text"><div class="srv-tile-label">پشتیبانی مستقیم</div><div class="srv-tile-val">تنظیم‌نشده</div></div>
+        <div class="srv-tile-text"><div class="srv-tile-label">پشتیبانی مستقیم</div><div class="srv-tile-val">لینک در تنظیمات ثبت نشده</div></div>
       </a>
       <a class="srv-tile" href="#" style="text-decoration:none;cursor:pointer">
         <div class="srv-tile-icon"><i class="ti ti-mail"></i></div>
-        <div class="srv-tile-text"><div class="srv-tile-label">ایمیل</div><div class="srv-tile-val">تنظیم‌نشده</div></div>
+        <div class="srv-tile-text"><div class="srv-tile-label">ایمیل پشتیبانی</div><div class="srv-tile-val">ثبت نشده</div></div>
       </a>
     </div>
   </div>
