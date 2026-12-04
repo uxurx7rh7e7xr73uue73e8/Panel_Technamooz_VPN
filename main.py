@@ -32,10 +32,10 @@ from fastapi.responses import HTMLResponse, JSONResponse, RedirectResponse, Resp
 if __name__ == "__main__":
     sys.modules.setdefault("main", sys.modules[__name__])
 
-logging.basicConfig(level=logging.INFO, format="%(asctime)s [%(levelname)s] [Technamooz] %(message)s")
-APP_NAME = "Panel Technamooz"
+logging.basicConfig(level=logging.INFO, format="%(asctime)s [%(levelname)s] [POMP NET] %(message)s")
+APP_NAME = "POMP NET MOHAMMAD"
 APP_VERSION = "1.0.0.0"
-logger = logging.getLogger("Technamooz")
+logger = logging.getLogger("POMP_NET")
 IRAN_TZ = ZoneInfo("Asia/Tehran")
 
 app = FastAPI(title=f"{APP_NAME} v{APP_VERSION} stable", docs_url=None, redoc_url=None)
@@ -322,7 +322,7 @@ def now_ir() -> datetime:
 def generate_config_link(
     uuid: str,
     host: str,
-    remark: str = "Technamooz",
+    remark: str = "POMP NET MOHAMMAD",
     protocol: str = DEFAULT_PROTOCOL,
     fingerprint: str | None = None,
     alpn: str | None = None,
@@ -387,12 +387,27 @@ def generate_config_link(
         return f"vless://{uuid}@{server_host}:{port_val}?{query}#{quote(remark)}"
 
 
+def config_display_name(link: dict, protocol: str | None = None) -> str:
+    """Build a real client-visible remark from stored plan metadata without changing UUIDs."""
+    label = str(link.get("label") or "کانفیگ").strip()
+    tier_value = str(
+        link.get("plan") or link.get("tier") or link.get("package") or link.get("subscription_type") or ""
+    ).strip().lower()
+    premium_markers = ("premium", "پریمیوم", "طلایی", "gold", "vip+")
+    label_lower = label.lower()
+    is_premium = any(marker in tier_value or marker in label_lower for marker in premium_markers)
+    tier = "PREMIUM" if is_premium else "VIP"
+    proto = protocol or link.get("protocol", DEFAULT_PROTOCOL)
+    proto_label = str(proto).upper().replace("-", " ")
+    return f"POMP NET MOHAMMAD • {tier} | {label} | {proto_label}"
+
+
 def vless_link_for_link(link: dict, uid: str, host: str) -> str:
     proto = link.get("protocol", DEFAULT_PROTOCOL)
     return generate_config_link(
         uid,
         host,
-        remark=f"Technamooz-{link.get('label', '')}",
+        remark=config_display_name(link),
         protocol=proto,
         fingerprint=link.get("fingerprint"),
         alpn=link.get("alpn"),
@@ -487,13 +502,13 @@ async def ensure_default_link():
     if not LINKS:
         uid = generate_uuid()
         LINKS[uid] = {
-            "label": "پیش‌فرض Technamooz",
+            "label": "POMP NET MOHAMMAD • VIP",
             "active": True,
             "created_at": datetime.now().isoformat(),
             "used_bytes": 0,
             "limit_bytes": 0,
             "expires_at": None,
-            "note": "کانفیگ اولیه ساخته‌شده توسط تیم Technamooz",
+            "note": "کانفیگ اولیه POMP NET MOHAMMAD",
             "sub_id": None,
             "protocol": "vless-ws",
             "fingerprint": "chrome",
@@ -527,7 +542,7 @@ async def create_sub_group(name: str, desc: str = "", password: str = "") -> tup
     sub_id = generate_uuid()
     uuid_key = secrets.token_urlsafe(16)
     sub = {
-        "name": (name or "گروه جدید Technamooz").strip()[:60],
+        "name": (name or "گروه جدید POMP NET").strip()[:60],
         "desc": (desc or "").strip()[:200],
         "password_hash": hash_password(password) if password else None,
         "uuid_key": uuid_key,
@@ -592,13 +607,13 @@ async def set_link_active(uid: str, active: bool) -> dict | None:
 
 
 # ── Subscription Formats Generators (Clash & Sing-box) ─────────────────────────
-def generate_clash_meta_yaml(links_list: list[tuple[str, dict]], host: str, profile_name: str = "Technamooz") -> str:
+def generate_clash_meta_yaml(links_list: list[tuple[str, dict]], host: str, profile_name: str = "POMP NET MOHAMMAD") -> str:
     proxies_yaml = []
     proxy_names = []
 
     for uid, link in links_list:
         proto = link.get("protocol", "vless-ws")
-        name = f"Technamooz - {link.get('label', 'Node')} ({proto})"
+        name = config_display_name(link, proto)
         proxy_names.append(name)
         server = (link.get("clean_ip") or "").strip() or host
         port = link.get("port") or 443
@@ -703,7 +718,7 @@ def generate_singbox_json(links_list: list[tuple[str, dict]], host: str) -> dict
 
     for uid, link in links_list:
         proto = link.get("protocol", "vless-ws")
-        tag = f"Technamooz - {link.get('label', 'Node')} ({proto})"
+        tag = config_display_name(link, proto)
         tags.append(tag)
         server = (link.get("clean_ip") or "").strip() or host
         port = link.get("port") or 443
@@ -796,8 +811,8 @@ async def health():
         "status": "ok",
         "app": APP_NAME,
         "version": APP_VERSION,
-        "team": "Technamooz",
-        "manager": "amirparsa",
+        "team": "POMP NET MOHAMMAD",
+        "manager": "POMP NET",
     }
 
 
@@ -815,8 +830,8 @@ async def system_info(_=Depends(require_auth)):
         "app_name": APP_NAME,
         "app_version": APP_VERSION,
         "status": "stable",
-        "team": "Technamooz",
-        "manager": "amirparsa",
+        "team": "POMP NET MOHAMMAD",
+        "manager": "POMP NET",
         "uptime": uptime(),
         "total_traffic": fmt_bytes(stats["total_bytes"]),
         "total_requests": stats["total_requests"],
@@ -838,10 +853,10 @@ async def download_backup(_=Depends(require_auth)):
             "links": dict(LINKS),
             "subs": dict(SUBS),
             "telegram": dict(BOT_SETTINGS),
-            "author": "Technamooz (amirparsa)",
+            "author": "POMP NET MOHAMMAD",
         }
     content = json.dumps(data, ensure_ascii=False, indent=2)
-    filename = f"technamooz_backup_{datetime.now().strftime('%Y%m%d_%H%M%S')}.json"
+    filename = f"pompnet_backup_{datetime.now().strftime('%Y%m%d_%H%M%S')}.json"
     return Response(
         content=content,
         media_type="application/json",
@@ -885,7 +900,7 @@ async def subscription_single(uuid: str, request: Request):
     host = get_host(request)
     fmt = request.query_params.get("format", "").lower()
     if request.url.path.endswith("/clash") or fmt == "clash":
-        yaml_content = generate_clash_meta_yaml([(uuid, link)], host, link.get("label", "Technamooz"))
+        yaml_content = generate_clash_meta_yaml([(uuid, link)], host, config_display_name(link))
         return Response(content=yaml_content, media_type="text/yaml")
     elif request.url.path.endswith("/singbox") or fmt == "singbox":
         sb_json = generate_singbox_json([(uuid, link)], host)
@@ -905,8 +920,8 @@ async def subscription_single(uuid: str, request: Request):
             exp_ts = 0
 
     headers = {
-        "profile-title": quote(link.get("label", "Technamooz")),
-        "support-url": "https://t.me/technamooz",
+        "profile-title": quote(config_display_name(link)),
+        "support-url": os.environ.get("SUPPORT_URL", ""),
         "profile-update-interval": "12",
         "Subscription-UserInfo": f"upload={used}; download=0; total={total}; expire={exp_ts}",
     }
@@ -939,7 +954,7 @@ async def sub_group_subscription(uuid_key: str, request: Request):
 
     fmt = request.query_params.get("format", "").lower()
     if request.url.path.endswith("/clash") or fmt == "clash":
-        yaml_content = generate_clash_meta_yaml(valid_links, host, sub.get("name", "Technamooz Group"))
+        yaml_content = generate_clash_meta_yaml(valid_links, host, sub.get("name", "POMP NET MOHAMMAD • GROUP"))
         return Response(content=yaml_content, media_type="text/yaml")
     elif request.url.path.endswith("/singbox") or fmt == "singbox":
         sb_json = generate_singbox_json(valid_links, host)
@@ -950,8 +965,8 @@ async def sub_group_subscription(uuid_key: str, request: Request):
     content = base64.b64encode("\n".join(uris).encode()).decode()
 
     headers = {
-        "profile-title": quote(sub.get("name", "Technamooz Group")),
-        "support-url": "https://t.me/technamooz",
+        "profile-title": quote(sub.get("name", "POMP NET MOHAMMAD • GROUP")),
+        "support-url": os.environ.get("SUPPORT_URL", ""),
         "profile-update-interval": "12",
     }
     return Response(content=content, media_type="text/plain", headers=headers)
@@ -965,7 +980,7 @@ async def subscription_all(request: Request, _=Depends(require_auth)):
 
     fmt = request.query_params.get("format", "").lower()
     if fmt == "clash":
-        return Response(content=generate_clash_meta_yaml(valid_links, host, "Technamooz All"), media_type="text/yaml")
+        return Response(content=generate_clash_meta_yaml(valid_links, host, "POMP NET MOHAMMAD • ALL"), media_type="text/yaml")
     elif fmt == "singbox":
         return Response(content=json.dumps(generate_singbox_json(valid_links, host), indent=2), media_type="application/json")
 
@@ -1203,7 +1218,7 @@ async def make_link(
         fp = DEFAULT_FINGERPRINT
 
     link_data = {
-        "label": label or "کانفیگ Technamooz",
+        "label": label or "POMP NET MOHAMMAD • VIP",
         "active": True,
         "created_at": datetime.now().isoformat(),
         "used_bytes": 0,
@@ -1409,7 +1424,7 @@ async def export_links(request: Request, _=Depends(require_auth)):
 @app.post("/api/subs")
 async def create_sub(request: Request, _=Depends(require_auth)):
     body = await request.json()
-    name = (body.get("name") or "گروه جدید Technamooz").strip()[:60]
+    name = (body.get("name") or "گروه جدید POMP NET").strip()[:60]
     desc = (body.get("desc") or "").strip()[:200]
     password = (body.get("password") or "").strip()
     sub_id, sub = await create_sub_group(name=name, desc=desc, password=password)
