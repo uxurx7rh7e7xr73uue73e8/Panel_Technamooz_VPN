@@ -21,3 +21,18 @@ class BrandingTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class LockedMenuTests(unittest.TestCase):
+    def test_news_and_card_number_are_locked(self):
+        from pathlib import Path
+        pages = (Path(__file__).resolve().parents[1] / "pages.py").read_text(encoding="utf-8")
+        self.assertIn('nav-it nav-locked', pages)
+        self.assertIn('> اخبار <', pages)
+        self.assertIn('> شماره کارت <', pages)
+        self.assertIn("document.querySelectorAll('.nav-it:not(.nav-locked)')", pages)
+
+    def test_navigation_ignores_empty_page_name(self):
+        from pathlib import Path
+        pages = (Path(__file__).resolve().parents[1] / "pages.py").read_text(encoding="utf-8")
+        self.assertIn("function navTo(name){\\n  if(!name)return;", pages)
