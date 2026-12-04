@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/pomp-net-logo.webp" alt="POMP NET MOHAMMAD logo" width="190">
+<table><tr><td align="center"><img src="assets/pomp-net-mohammad-logo-1.svg" alt="POMP NET MOHAMMAD Royal Lion" width="180"><br><b>ROYAL LION</b></td><td align="center"><img src="assets/pomp-net-mohammad-logo-2.svg" alt="POMP NET MOHAMMAD Royal Shield" width="180"><br><b>ROYAL SHIELD</b></td></tr></table>
 
 # POMP NET MOHAMMAD
 ### SUPER JINX ULTIMATE
@@ -34,10 +34,10 @@
 
 ## ✦ طراحی و هویت بصری
 
-- لوگوی بالا از همان تصویر لوگویی استفاده می‌کند که در رابط پنل فعلی تعبیه شده است.
+- دو نشان متفاوت استفاده می‌شوند: نشان شیر تاج‌دار برای صفحه ورود و نشان سپر P برای داشبورد و نوار کناری.
 - دکمه‌های رنگی و نشان‌های وضعیت در README با Badgeهای قابل کلیک پیاده‌سازی شده‌اند.
 - تم محصول بر پایه مشکی و بنفش نئونی است؛ بدون تغییر بی‌دلیل هسته پنل.
-- ظاهر واقعی دکمه‌های شیشه‌ای داخل خود پنل در `pages.py` پیاده‌سازی می‌شود؛ Badgeهای README فقط ظاهر مستندات GitHub هستند و CSS سفارشی README را نمی‌توانند اجرا کنند.
+- لوگوها به‌صورت دارایی استاتیک از مسیر `/assets` سرو می‌شوند؛ صفحه ورود و داشبورد عمداً از دو نشان جداگانه استفاده می‌کنند.
 
 ## ✦ امکانات موجود در کد
 
