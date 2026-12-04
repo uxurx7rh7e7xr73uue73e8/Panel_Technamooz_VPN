@@ -1,3 +1,7 @@
+
+کد نویسی شده توسط تیم پمپ نت 
+
+
 # Panel Technamooz `v1.0.0.0` <span style="color:#10b981;font-weight:bold;font-size:0.7em;">STABLE</span>
 
 > پنل فوق‌حرفه‌ای و یکپارچه ساخت، توزیع و مدیریت کانفیگ‌های ابری VPN بر پایهٔ پایتون و FastAPI  
