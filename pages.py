@@ -714,6 +714,8 @@ a{color:inherit;text-decoration:none}
 .nav-it i{font-size:16px;width:18px;text-align:center;flex-shrink:0}
 .nav-it:hover{background:var(--accent-d);color:var(--t2)}
 .nav-it.on{background:var(--accent-d);color:var(--t1);border-right-color:var(--accent);font-weight:600}
+.nav-it.nav-locked{opacity:.48;cursor:not-allowed!important;pointer-events:none;filter:saturate(.35)}
+.nav-lock-badge{margin-right:auto;font-size:10px;padding:2px 7px;border-radius:20px;background:rgba(139,53,255,.16);color:#c4a5fd;border:1px solid rgba(139,53,255,.3)}
 .nav-badge{margin-right:auto;background:rgba(59,130,246,0.15);color:var(--accent2);font-size:9px;padding:1px 6px;border-radius:20px;font-weight:700}
 .sb-foot{padding:12px 14px;border-top:1px solid var(--card-b)}
 .tg-btn{display:flex;align-items:center;justify-content:center;gap:8px;background:linear-gradient(135deg,#0098e6,#0077bb);color:#fff;border-radius:9px;padding:10px;font-size:12.5px;font-weight:600;font-family:inherit;border:none;cursor:pointer;width:100%;transition:.15s}
@@ -1461,6 +1463,8 @@ input:focus,select:focus,textarea:focus{border-color:var(--accent)!important;box
     <div class="nav-it" data-pg="settings"><i class="ti ti-settings"></i> تنظیمات</div>
     <div class="nav-it" data-pg="telegram"><i class="ti ti-brand-telegram"></i> ربات تلگرام</div>
     <div class="nav-it" data-pg="support"><i class="ti ti-headset"></i> پشتیبانی</div>
+    <div class="nav-it nav-locked" aria-disabled="true" tabindex="-1" title="این بخش قفل است"><i class="ti ti-lock"></i> اخبار <span class="nav-lock-badge">قفل</span></div>
+    <div class="nav-it nav-locked" aria-disabled="true" tabindex="-1" title="این بخش قفل است"><i class="ti ti-credit-card"></i> شماره کارت <span class="nav-lock-badge">قفل</span></div>
   </div>
   <div class="sb-foot">
     <button class="theme-btn" id="lang-btn" onclick="toggleLanguage()">EN</button>
@@ -2100,13 +2104,14 @@ document.getElementById('open-sb').addEventListener('click',openSb);
 document.getElementById('close-sb').addEventListener('click',closeSb);
 overlay.addEventListener('click',closeSb);
 function navTo(name){
-  document.querySelectorAll('.nav-it').forEach(n=>n.classList.toggle('on',n.dataset.pg===name));
+  if(!name)return;
+  document.querySelectorAll('.nav-it:not(.nav-locked)').forEach(n=>n.classList.toggle('on',n.dataset.pg===name));
   document.querySelectorAll('.pg').forEach(p=>p.classList.toggle('on',p.id==='pg-'+name));
   const loaders={links:loadLinks,connections:loadConns,errors:loadErrs,subscriptions:loadSubsPage,subgroups:loadSubs,logs:loadActivity};
   if(loaders[name])loaders[name]();
   closeSb();window.scrollTo({top:0,behavior:'smooth'});
 }
-document.querySelectorAll('.nav-it').forEach(el=>el.addEventListener('click',()=>navTo(el.dataset.pg)));
+document.querySelectorAll('.nav-it:not(.nav-locked)').forEach(el=>el.addEventListener('click',()=>navTo(el.dataset.pg)));
 function openModal(id){document.getElementById(id).classList.add('open')}
 function closeModal(id){document.getElementById(id).classList.remove('open')}
 let prevTraf=0,ch1,ch2,ch3;
